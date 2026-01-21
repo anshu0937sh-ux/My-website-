@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+
+<style>
+button{
+    background: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover{
+    background: darkblue;
+    transform: scale(1.1);
+}
+</style>
+
+</head>
+
+<body style="background:#f2f2f2; text-align:center; font-family:Arial;">
+
+<div style="
+background:white;
+width:90%;
+max-width:400px;
+margin:auto;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 10px gray;
+">
+
+<h1>Hello Aniket</h1>
+
+<p>Ye meri website hai</p>
+
+<a href="contact.html">Contact</a>
+<br><br>
+
+<<button onclick="showMsg('B1')">B1</button><br><br>
+<button onclick="showMsg('B2')">B2</button><br><br>
+<button onclick="showMsg('B3')">B3</button>
+
+<h3>Learning Web Development 🚀</h3>
+
+<img src="photo.jpg" width="200">
+
+</div>
+<script>
+function showMsg(btn){
+    if(btn === 'B1'){
+        alert("Welcome Aniket 👋 (Button 1)");
+    }
+    else if(btn === 'B2'){
+        alert("Welcome Aniket 🚀 (Button 2)");
+    }
+    else if(btn === 'B3'){
+        alert("Welcome Aniket 💻 (Button 3)");
+    }
+}
+</script>
+
+</body>
+</html>
